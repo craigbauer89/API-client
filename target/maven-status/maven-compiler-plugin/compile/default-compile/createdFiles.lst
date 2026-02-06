@@ -1,0 +1,6 @@
+com\mioestore\truelayer_test\integration\Holdings.class
+com\mioestore\truelayer_test\integration\TestRepository.class
+com\mioestore\truelayer_test\AssetMessageClient.class
+com\mioestore\truelayer_test\TokenClient.class
+com\mioestore\truelayer_test\App.class
+com\mioestore\truelayer_test\MSALTokenClient.class
